@@ -354,9 +354,6 @@ a{
 .footer__link:hover{
     color: chocolate;
 }
-.footer__content{
-
-}
 .footer__icons{
     display: flex;
     align-items: flex-start;
